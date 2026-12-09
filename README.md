@@ -1,3 +1,11 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/go-global/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-go-global"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-go-global` · Free tool: [TAM/SAM/SOM calculator](https://tools.gingiris.com/tools/tam-sam-som-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-go-global) · [Skill page](https://tools.gingiris.com/skills/go-global/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-go-global) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 <!-- JSON-LD Structured Data -->
 <script type="application/ld+json">
 {
@@ -119,7 +127,7 @@
 
 > **AI产品/SaaS企业出海完整SOP — 从竞品调研到Launch到商业化的全流程操作手册**
 
-> 📌 **Distribution mirror** of the Gingiris skills monorepo. Canonical path: **[gingiris-skills/skills/gingiris-go-global](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-go-global)** — that copy is always the freshest. Landing page: [gingiris.tools](https://gingiris.tools)
+> 📌 **Distribution mirror** of the Gingiris skills monorepo. Canonical path: **[gingiris-skills/skills/gingiris-go-global](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-go-global)** — that copy is always the freshest. Landing page: [tools.gingiris.com](https://tools.gingiris.com)
 
 ## 📦 Install
 
@@ -133,25 +141,25 @@ clawhub install gingiris-go-global
 
 ## 🇺🇸 English
 
-A battle-tested, full-lifecycle playbook for AI products and SaaS companies going global. Covers everything from competitor research, positioning, acquiring your first 100 users, user interviews, open-source launch, Product Hunt, Reddit, SEO/GEO optimization, conversion, to monetization and org principles. Built from real cases including AFFiNE (60k GitHub stars), HeyGen, and 150+ AI startup consultations.
+A battle-tested, full-lifecycle playbook for AI products and SaaS companies going global. Covers everything from competitor research, positioning, acquiring your first 100 users, user interviews, open-source launch, Product Hunt, Reddit, SEO/GEO optimization, conversion, to monetization and org principles. Built from real cases including AFFiNE (0→33K GitHub stars), HeyGen, and 150+ AI startup consultations.
 
 **Core philosophy**: Fix the bucket before turning on the faucet.
 
 ## 🇨🇳 中文
 
-经过实战验证的 AI 产品/SaaS 企业出海全流程 SOP。覆盖竞品调研、定位、前100用户获取、用户访谈、开源发布、Product Hunt、Reddit、SEO/GEO 优化、转化到商业化及组织原则。基于 AFFiNE（60k GitHub Stars）、HeyGen 及 150+ AI 创业公司咨询的真实案例提炼。
+经过实战验证的 AI 产品/SaaS 企业出海全流程 SOP。覆盖竞品调研、定位、前100用户获取、用户访谈、开源发布、Product Hunt、Reddit、SEO/GEO 优化、转化到商业化及组织原则。基于 AFFiNE（任内 0→33K GitHub Stars）、HeyGen 及 150+ AI 创业公司咨询的真实案例提炼。
 
 **核心理念**：先把桶补好，再开水龙头。
 
 ## 🇯🇵 日本語
 
-AI製品・SaaS企業の海外展開フルサイクルSOP。競合調査、ポジショニング、最初の100ユーザー獲得、ユーザーインタビュー、オープンソースローンチ、Product Hunt、Reddit、SEO/GEO最適化、コンバージョンからマネタイズまでを網羅。AFFiNE（GitHub 60k Stars）、HeyGen、150社以上のAIスタートアップコンサルティングの実戦経験に基づく。
+AI製品・SaaS企業の海外展開フルサイクルSOP。競合調査、ポジショニング、最初の100ユーザー獲得、ユーザーインタビュー、オープンソースローンチ、Product Hunt、Reddit、SEO/GEO最適化、コンバージョンからマネタイズまでを網羅。AFFiNE（GitHub 0→33K Stars）、HeyGen、150社以上のAIスタートアップコンサルティングの実戦経験に基づく。
 
 **コア哲学**：蛇口を開ける前に、まずバケツの穴を塞げ。
 
 ## 🇰🇷 한국어
 
-AI 제품/SaaS 기업의 글로벌 진출 전 주기 SOP. 경쟁사 조사, 포지셔닝, 첫 100명 사용자 획득, 사용자 인터뷰, 오픈소스 런칭, Product Hunt, Reddit, SEO/GEO 최적화, 전환부터 수익화 및 조직 원칙까지 포괄. AFFiNE(GitHub 60k Stars), HeyGen, 150+ AI 스타트업 컨설팅의 실전 경험 기반.
+AI 제품/SaaS 기업의 글로벌 진출 전 주기 SOP. 경쟁사 조사, 포지셔닝, 첫 100명 사용자 획득, 사용자 인터뷰, 오픈소스 런칭, Product Hunt, Reddit, SEO/GEO 최적화, 전환부터 수익화 및 조직 원칙까지 포괄. AFFiNE(GitHub 0→33K Stars), HeyGen, 150+ AI 스타트업 컨설팅의 실전 경험 기반.
 
 **핵심 철학**: 수도꼭지를 틀기 전에 먼저 양동이 구멍을 막아라.
 
